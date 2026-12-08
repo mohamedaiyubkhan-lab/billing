@@ -1,0 +1,887 @@
+.pending-page {
+    min-height: 100vh;
+    padding: 25px;
+    box-sizing: border-box;
+    background: #f4f7fc;
+    color: #263b52;
+}
+
+.pending-page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.pending-page-heading h1 {
+    margin: 0 0 6px;
+    color: #193452;
+    font-size: 25px;
+}
+
+.pending-page-heading p {
+    margin: 0;
+    color: #8795a8;
+    font-size: 13px;
+}
+
+.pending-primary-btn {
+    min-height: 40px;
+    padding: 0 17px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    border-radius: 7px;
+    background: #2469e8;
+    color: white;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.pending-primary-btn:hover {
+    background: #1557c9;
+}
+
+.pending-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.pending-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.pending-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.pending-icon.blue {
+    background: #eaf3ff;
+    color: #2475dc;
+}
+
+.pending-icon.orange {
+    background: #fff3e3;
+    color: #df942e;
+}
+
+.pending-icon.green {
+    background: #e7f8ef;
+    color: #169b68;
+}
+
+.pending-icon.purple {
+    background: #f1eaff;
+    color: #895bd1;
+}
+
+.pending-summary-card span {
+    color: #8795a8;
+    font-size: 12px;
+}
+
+.pending-summary-card h2 {
+    margin: 7px 0 5px;
+    color: #203954;
+    font-size: 21px;
+    overflow-wrap: anywhere;
+}
+
+.pending-summary-card p {
+    margin: 0;
+    color: #9ba7b6;
+    font-size: 11px;
+}
+
+.pending-panel {
+    padding: 22px;
+    margin-bottom: 21px;
+    background: #fff;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+}
+
+.pending-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.pending-panel-heading h2 {
+    margin: 0 0 6px;
+    color: #203954;
+    font-size: 17px;
+}
+
+.pending-panel-heading p {
+    margin: 0;
+    color: #8c9aad;
+    font-size: 12px;
+}
+
+.pending-table-tools {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.pending-search {
+    width: 250px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 11px;
+    box-sizing: border-box;
+    border: 1px solid #e0e7ef;
+    border-radius: 6px;
+    color: #8999aa;
+}
+
+.pending-search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    color: #405775;
+    font-size: 12px;
+}
+
+.pending-filter {
+    height: 39px;
+    min-width: 115px;
+    padding: 0 10px;
+    border: 1px solid #e0e7ef;
+    border-radius: 6px;
+    background: #fff;
+    color: #52677f;
+    font-size: 12px;
+    outline: none;
+}
+
+.pending-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.pending-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.pending-table thead {
+    background: #f4f7fb;
+}
+
+.pending-table th {
+    padding: 14px 12px;
+    color: #647993;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    border-bottom: 1px solid #e5ebf2;
+}
+
+.pending-table td {
+    padding: 15px 12px;
+    color: #536981;
+    font-size: 12px;
+    border-bottom: 1px solid #edf1f5;
+    white-space: nowrap;
+}
+
+.pending-table tbody tr:hover {
+    background: #f9fbfe;
+}
+
+.pending-table td strong {
+    color: #294462;
+}
+
+.pending-patient {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.pending-patient span {
+    color: #96a3b2;
+    font-size: 10px;
+}
+
+.pending-balance {
+    color: #d58a27 !important;
+}
+
+.pending-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 75px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.pending-status.pending {
+    background: #fff3dd;
+    color: #bd801f;
+}
+
+.pending-status.partial {
+    background: #e8f2ff;
+    color: #2472c5;
+}
+
+.pending-collect-btn {
+    padding: 7px 13px;
+    border: none;
+    border-radius: 5px;
+    background: #eaf3ff;
+    color: #1769ce;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.pending-collect-btn:hover {
+    background: #d9eaff;
+}
+
+.pending-empty {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    color: #9aa9b9;
+    text-align: center;
+    white-space: normal;
+}
+
+.pending-empty strong {
+    color: #536981;
+    font-size: 13px;
+}
+
+.pending-empty span {
+    color: #9aa7b6;
+    font-size: 11px;
+}
+
+.pending-table-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 15px;
+    color: #8c9aad;
+    font-size: 11px;
+}
+
+.pending-bottom-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+}
+
+.pending-bottom-summary div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.pending-bottom-summary span {
+    color: #8795a8;
+    font-size: 12px;
+}
+
+.pending-bottom-summary strong {
+    color: #203954;
+    font-size: 19px;
+}
+
+.pending-bottom-summary .pending-highlight {
+    color: #d58a27;
+}
+
+@media (max-width: 1100px) {
+    .pending-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .pending-page {
+        padding: 16px 12px;
+    }
+
+    .pending-page-heading,
+    .pending-panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pending-table-tools {
+        width: 100%;
+    }
+
+    .pending-search {
+        flex: 1;
+        width: auto;
+    }
+
+    .pending-panel {
+        padding: 15px;
+    }
+
+    .pending-bottom-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .pending-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pending-table-tools {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pending-search,
+    .pending-filter {
+        width: 100%;
+    }
+
+    .pending-table-footer {
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   DATE FILTER SECTION
+========================================= */
+
+.pending-panel {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 22px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pending-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.pending-panel-heading h2 {
+    display: flex;
+    align-items: center;
+    color: #1e293b;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0 0 7px;
+}
+
+.pending-panel-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Date filter fields */
+
+.pending-date-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 650px;
+}
+
+.pending-date-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pending-date-field label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pending-date-field input {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+}
+
+.pending-date-field input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Reset date button */
+
+.pending-date-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 9px 15px;
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pending-date-reset:hover {
+    background: #dbeafe;
+    border-color: #93c5fd;
+}
+
+/* Date validation message */
+
+.pending-date-error {
+    color: #dc2626;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 7px;
+    padding: 10px 13px;
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================================
+   TABLE TOOLBAR
+========================================= */
+
+.pending-table-tools {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.pending-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 11px;
+    background: #ffffff;
+    border: 1px solid #dbe1e8;
+    border-radius: 7px;
+    color: #64748b;
+}
+
+.pending-search input {
+    width: 190px;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #334155;
+    font-size: 13px;
+}
+
+.pending-search input::placeholder {
+    color: #94a3b8;
+}
+
+.pending-search input[type="date"] {
+    width: 165px;
+}
+
+.pending-filter {
+    min-height: 40px;
+    padding: 0 12px;
+    border: 1px solid #dbe1e8;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+}
+
+.pending-filter:focus {
+    border-color: #2563eb;
+}
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.pending-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.pending-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 11px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pending-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.pending-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.pending-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.pending-icon.green {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.pending-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.pending-summary-card span {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.pending-summary-card h2 {
+    color: #1e293b;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.pending-summary-card p {
+    color: #94a3b8;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* =========================================
+   PENDING TABLE
+========================================= */
+
+.pending-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.pending-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+.pending-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    padding: 14px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.pending-table td {
+    color: #334155;
+    font-size: 13px;
+    padding: 14px 12px;
+    border-bottom: 1px solid #edf0f4;
+    vertical-align: middle;
+}
+
+.pending-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.pending-patient {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.pending-patient strong {
+    color: #1e293b;
+    font-size: 13px;
+}
+
+.pending-patient span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.pending-balance {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+.pending-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pending-status.pending {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.pending-status.partial {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.pending-collect-btn {
+    padding: 7px 13px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.pending-collect-btn:hover {
+    background: #1d4ed8;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.pending-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 35px 15px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+.pending-empty svg {
+    color: #10b981;
+}
+
+.pending-empty strong {
+    color: #334155;
+    font-size: 15px;
+}
+
+.pending-empty span {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* =========================================
+   TABLE FOOTER
+========================================= */
+
+.pending-table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 15px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* =========================================
+   BOTTOM SUMMARY
+========================================= */
+
+.pending-bottom-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.pending-bottom-summary>div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+}
+
+.pending-bottom-summary span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.pending-bottom-summary strong {
+    color: #1e293b;
+    font-size: 20px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.pending-bottom-summary .pending-highlight {
+    color: #dc2626;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+    .pending-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .pending-panel {
+        padding: 16px;
+    }
+
+    .pending-panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pending-date-filter {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+
+    .pending-table-tools {
+        width: 100%;
+    }
+
+    .pending-search {
+        flex: 1;
+    }
+
+    .pending-search input {
+        width: 100%;
+    }
+
+    .pending-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pending-bottom-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .pending-table-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .pending-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .pending-table-tools {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pending-search {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .pending-filter {
+        width: 100%;
+    }
+
+    .pending-summary-card {
+        padding: 15px;
+    }
+}
